@@ -1,0 +1,1 @@
+Upload this project to GitHub (main branch). GitHub Actions will create a one-click Windows installer.
